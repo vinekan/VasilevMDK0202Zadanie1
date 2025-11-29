@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>VasilevMDK0202</name>
+    </assembly>
+    <members>
+        <member name="T:VasilevMDK0202.MaterialCalculationWindow">
+            <summary>
+            Логика взаимодействия для MaterialCalculationWindow.xaml
+            Окно для расчета количества материалов для производства продукции
+            </summary>
+            <summary>
+            MaterialCalculationWindow
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.MaterialCalculationWindow.LoadProductInfo">
+            <summary>
+            Загрузка информации о продукции
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.MaterialCalculationWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.PartnerEditWindow">
+            <summary>
+            Окно для редактирования и добавления заявок партнеров
+            </summary>
+            <summary>
+            PartnerEditWindow
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.PartnerEditWindow.SaveButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Метод для сохранения
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.PartnerEditWindow.ValidatePartnerInput">
+            <summary>
+            Метод для проверки корректности введенных данных
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.PartnerEditWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.ProductInRequest">
+            <summary>
+            Класс для вывода продукта в заявке
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.ProductsWindow">
+            <summary>
+            Логика взаимодействия для ProductsWindow.xaml
+            Окно продукции
+            </summary>
+            <summary>
+            ProductsWindow
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.ProductsWindow.CalculateMaterialsButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Метод для открытия окна для расчета материалов в продукции 
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.ProductsWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.App">
+            <summary>
+            Логика взаимодействия для App.xaml
+            </summary>
+            <summary>
+            App
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.App.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.App.Main">
+            <summary>
+            Application Entry Point.
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.MainWindow">
+            <summary>
+            Логика взаимодействия для MainWindow.xaml
+            Окно для просмотра заявок партнеров
+            </summary>
+            <summary>
+            MainWindow
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.MainWindow.MainWindow_Loaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Загрузка списка заявок
+            </summary>
+        </member>
+        <member name="M:VasilevMDK0202.MainWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.PartnerRequestViewModel">
+            <summary>
+            Класс для отображения заявки партнера
+            </summary>
+        </member>
+        <member name="T:VasilevMDK0202.Properties.Resources">
+            <summary>
+              Класс ресурсов со строгим типом для поиска локализованных строк и пр.
+            </summary>
+        </member>
+        <member name="P:VasilevMDK0202.Properties.Resources.ResourceManager">
+            <summary>
+              Возврат кэшированного экземпляра ResourceManager, используемого этим классом.
+            </summary>
+        </member>
+        <member name="P:VasilevMDK0202.Properties.Resources.Culture">
+            <summary>
+              Переопределяет свойство CurrentUICulture текущего потока для всех
+              подстановки ресурсов с помощью этого класса ресурсов со строгим типом.
+            </summary>
+        </member>
+    </members>
+</doc>
